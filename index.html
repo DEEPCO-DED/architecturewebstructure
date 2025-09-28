@@ -16,7 +16,7 @@
     body {
       margin: 0;
       padding-top: 70px; /* Push content below fixed header */
-      background-color: white;
+      background: whitesmoke;
       font-family: Arial, sans-serif;
     }
 
@@ -26,7 +26,7 @@
       position: fixed;
       top: 0;
       width: 100%;
-      background:  #E2725B;
+      background:white;
       z-index: 1000;
     }
 
@@ -100,7 +100,7 @@
       justify-content: center;
       align-items: center;
       margin: 30px 0;
-      height: 50px;
+      height: 30px;
     }
 
     /* First card section */
@@ -110,6 +110,10 @@
       gap: 60px;
       margin: 100px 5% 0;
       flex-wrap: wrap;
+      background-color: #E2725B;
+      padding: 50px;
+     border-top-left-radius: 20px;
+     border-bottom-right-radius: 20px;
     }
 
     .container-fluid-card-1st img {
@@ -191,35 +195,10 @@
       line-height: 1.5;
     }
 
-    /* Dropdown */
-    .DROPDOWN {
-      display: flex;
-      justify-content: center;
-      margin: 50px 0 20px;
-    }
+  
+    
 
-    /* Services containers */
-    .container3, .container4 {
-      margin: 10% auto;
-      padding: 20px;
-      border-radius: 20px;
-      box-shadow: 5px 5px 5px rgba(0,0,0,0.3);
-      transition: transform 0.3s ease;
-      width: 80%;
-    }
-
-    .container3:hover, .container4:hover { transform: scale(1.05); }
-
-    .container3 ul, .container4 ul {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 18px;
-      font-weight: bold;
-      text-align: center;
-      color: green;
-    }
+    
 
     .container4 ul li:hover {
       background-color: rgba(255,166,0,0.7);
@@ -370,7 +349,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: rgba(0,0,0,0.35);
+      
       pointer-events: none;
     }
 
@@ -397,9 +376,10 @@
         
     }
     .whatwedo P{
-        color:whitesmoke;
+        color:white;
      
      font-style: italic;
+        text-align: center;
     }
     .container-fluid-CONTACT {
         background-color: #E2725B;
@@ -430,6 +410,138 @@
   z-index: 5500;
 }
 
+/* loginform */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  margin: 10% auto;
+  width: 300px;
+  border-radius: 8px;
+  text-align: center;
+}
+.modal-content input {
+  width: 90%;
+  padding: 8px;
+  margin: 8px 0;
+}
+.modal-content button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.close {
+  float: right;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* latest update on ourservice  */
+.SERVICES-SECTION {
+  padding: 50px;
+    background: url("LAND-BEAUTIFUL.jpg") no-repeat center center;
+  background-size: cover;
+  /* soft beige background */
+}
+
+.OUR-SERVICES {
+  text-align: center;
+  font-size: 2.5rem;
+  color:#E2725B; /* earthy brown */
+  margin-bottom: 20px;
+
+}
+
+
+.custom-card {
+ border: none;
+  border-radius: 12px;
+  background: #fffef7ee; /* light earthy tone */
+  box-shadow: 0 0 10px white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-size: 1.25rem;
+  color: #4b2e18; /* deeper earthy brown */
+  margin-top: 10px;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #3a2f2f;
+}
+
+.card-body i {
+  font-size: 2rem;
+  color: #8b5e3c; /* icon earthy color */
+  margin-bottom: 10px;
+  margin-left: 40%;
+}
+
+/* CONSULTANCY AND CONSTRUCTION */
+
+
+.CONSULTANCY-SECTION{
+  margin-top: 50PX;
+  background: url(HUT.jpg)no-repeat center center;
+  background-size: cover;
+  padding: 50PX;
+
+}
+  .CONSULT-CARD {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 50px;
+    background-color: #fdf7f5c4;
+  }
+
+  .scrollable-list {
+    max-height: 150px; /* adjust the height as needed */
+    overflow-y: auto;
+    margin-top: 10px;
+    padding-right: 10px; /* to prevent scrollbar overlapping text */
+  }
+
+  .scrollable-list ul {
+    padding-left: 20px;
+    margin: 0;
+    margin-left: 40%;
+    align-items: center;
+    list-style: none;
+  }
+
+  .scrollable-list li {
+    margin-bottom: 8px;
+    font-size: 16px;
+  }
+
+  /* Optional: nice scrollbar style */
+  .scrollable-list::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scrollable-list::-webkit-scrollbar-thumb {
+    background-color: #a3c293;
+    border-radius: 3px;
+  }
+
+
+/* CONSULTANCY AND CONSTRUCTION  END*/
 
 
 </style>
@@ -440,32 +552,95 @@
   <!-- Header -->
   <header>
     <nav class="head">
-      <a href="#"><img src="POURA-TEXT.png" alt="Logo"></a>
-
-      <ul>
+      <a href="#"><img src="NEWUP.png" style="width: 350px; height: 50PX;"  alt="Logo"></a>
+      
+      <ul style="color: black;">
         <li>Home |</li>
         <li>Shop |</li>
         <li>Experiences |</li>
         <li>About Us |</li>
         <li>Contact / Support |</li>
-        <li>Login/Sign Up</li>
+        <li id="authBtn"     style="color:brown;">Login/Sign Up</li>
       </ul>
 
-      <div class="hamburger" onclick="document.querySelector('.head ul').classList.toggle('show')">
+      <div class="hamburger" style="color: #e2725bcb;" onclick="document.querySelector('.head ul').classList.toggle('show')">
         ☰
       </div>
     </nav>
   </header>
+  <div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Login</h2>
+    <form id="loginForm">
+      <label>Username:</label>
+      <input type="text" id="username" required>
+      <label>Password:</label>
+      <input type="password" id="password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</div>
+  <script>
+const authBtn = document.getElementById("authBtn");
+const loginModal = document.getElementById("loginModal");
+const closeBtn = document.querySelector(".close");
+const loginForm = document.getElementById("loginForm");
 
+let loggedIn = localStorage.getItem("loggedIn") === "true";
+
+// Update button text
+function updateAuthBtn() {
+  authBtn.textContent = loggedIn ? "Logout" : "Login/Sign Up";
+}
+
+// Show login modal
+authBtn.addEventListener("click", () => {
+  if (loggedIn) {
+    // Logout
+    loggedIn = false;
+    localStorage.setItem("loggedIn", "false");
+    alert("You have been logged out!");
+    updateAuthBtn();
+  } else {
+    loginModal.style.display = "block";
+  }
+});
+
+// Close modal
+closeBtn.addEventListener("click", () => {
+  loginModal.style.display = "none";
+});
+
+// Submit login form
+loginForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const user = document.getElementById("username").value;
+  const pass = document.getElementById("password").value;
+
+  // Demo check (replace with real validation later)
+  if (user && pass) {
+    loggedIn = true;
+    localStorage.setItem("loggedIn", "true");
+    alert("Welcome, " + user + "!");
+    loginModal.style.display = "none";
+    updateAuthBtn();
+  } else {
+    alert("Invalid username or password!");
+  }
+});
+
+// Initial state
+updateAuthBtn();
+</script>
 
   <!-- Logo -->
-  <div class="POURALOGO"><img src="POURALOGO.png" alt=""></div>
-
+  
   <!-- Carousel -->
   <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <img src="palcedpeople.jpg" class="d-block w-100" alt="">
+        <img src="Western-Ghats-India-Kerala.jpg" class="d-block w-100" alt="">
         <button>Explore More</button>
       </div>
       <div class="carousel-item">
@@ -473,7 +648,7 @@
         <button>Explore More</button>
       </div>
       <div class="carousel-item">
-        <img src="boatt@travel.jpg" class="d-block w-100" alt="">
+        <img src="temple.sreepdmnb.jpg" class="d-block w-100" alt="">
         <button>Explore More</button>
       </div>
     </div>
@@ -548,50 +723,179 @@ They carry the Thidambu (the idol or representation of the deity) in a grand pro
   </div>
 
   <!-- Dropdown -->
-  <div class="DROPDOWN">
-    <div class="dropdown">
-      <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">Dropdown</button>
-      <ul class="dropdown-menu">
-        <li><a class="dropdown-item" href="#">Action</a></li>
-        <li><a class="dropdown-item" href="#">Another action</a></li>
-        <li><a class="dropdown-item" href="#">Something else</a></li>
-      </ul>
+ 
+
+  <!-- Services -->
+  
+<div class="SERVICES-SECTION">
+  <h1  style="font-weight:700;"    class="OUR-SERVICES">Our Services</h1>
+  <div  class="SERVICE-CARDS mb-5">
+    <h2 style="color:white; font-weight: 600;">Heritage Management</h2>
+  </div>
+
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card custom-card">
+        <div class="card-body">
+          <i     class="fas fa-landmark"></i>
+          <h5 class="card-title">Heritage Management</h5>
+          <p class="card-text">
+            Heritage Management at Paurasthya focuses on preserving and promoting tangible heritage like monuments and artifacts, and intangible heritage like traditions and arts for future generations.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card custom-card">
+        <div class="card-body">
+          <i class="fas fa-tree"></i>
+          <h5 class="card-title">Preservation, Conservation & Survey</h5>
+          <p class="card-text">
+            Preservation, Conservation & Survey involve protecting and maintaining heritage, restoring and stabilizing artifacts and sites, and documenting them systematically to ensure heritage is safeguarded for future generations.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card custom-card">
+        <div class="card-body">
+          <i class="fas fa-database"></i>
+          <h5 class="card-title">Documentation Of All Heritages</h5>
+          <p class="card-text">
+            Involves systematically recording, cataloging, and archiving cultural and historical assets to preserve knowledge, support research, and ensure their protection for future generations.
+          </p>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- Services -->
-  <div class="container3">
-    <h1>Our Services</h1>
-    <h3>Heritage Management</h3>
-    <p>Preserving The Past, Sustaining The Future</p>
-    <ul>
-      <li>Heritage Site Conservation</li>
-      <li>Architectural Restoration</li>
-      <li>Archaeological Research</li>
-      <li>Cultural Landscape Preservation</li>
-      <li>Community Engagement Programs</li>
-      <li>Heritage Education and Outreach</li>
-      <li>Digital Documentation and Archiving</li>
-      <li>Policy Development and Advocacy</li>
-      <li>Tourism Management and Interpretation</li>
-      <li>Sustainable Heritage Practices</li>
-    </ul>
+  <!-- second row -->
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card custom-card">
+        <div class="card-body">
+          <i class="fas fa-search"></i>
+          <h5 class="card-title">Tribal Study</h5>
+          <p class="card-text">
+            Tribal Study is the systematic study of tribal communities to understand their culture, traditions, languages, and economic practices, aiming to preserve their heritage and connection with the environment.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card custom-card">
+        <div class="card-body">
+          <i class="fas fa-users"></i>
+          <h5 class="card-title">Cultural Activities</h5>
+          <p class="card-text">
+            Cultural Activities are events that showcase traditions, arts, music, dance, and festivals of communities, helping preserve heritage and promote social cohesion.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card custom-card">
+        <div class="card-body">
+          <i class="fa-solid fa-compass"></i>
+          <h5 class="card-title">Tourism Management & Interpretation</h5>
+          <p class="card-text">
+            Tourism Management & Interpretation is about guiding visitors at heritage sites, protecting them, and helping people understand their history and cultural value.
+          </p>
+        </div>
+      </div>
+    </div>
   </div>
 
-  <div class="container4">
-    <h1>Consultancy And Construction</h1>
-    <p>Eco Friendly And Sustainable Housing</p>
-    <ul>
-      <li>Traditional Indian Architecture</li>
-      <li>Traditional Statues</li>
-      <h4>Natural & Sustainable Construction</h4>
-      <li>Bamboo Huts</li>
-      <li>Mud Huts</li>
-      <li>Steel Huts</li>
-      <li>Eco Friendly Houses</li>
-    </ul>
+
+</div>
+
+
+<!--  Consultancy Section -->
+
+<div class="CONSULTANCY-SECTION">
+  <h1 class="SECTION-TITLE">Consultancy and Construction</h1>
+
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <div class="card CONSULT-CARD">
+        <div class="card-body">
+          <i class="fas fa-gopuram"></i>
+          <h5 class="card-title">Traditional Indian Architecture</h5>
+          <p class="card-text">
+            Promoting architectural styles rooted in Indian tradition, blending cultural heritage with modern functionality.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card CONSULT-CARD">
+        <div class="card-body">
+          <i class="fas fa-dharmachakra"></i>
+          <h5 class="card-title">Traditional Statues</h5>
+          <p class="card-text">
+            Designing and creating statues inspired by traditional styles, preserving cultural and spiritual symbolism.
+          </p>
+        </div>
+      </div>
+    </div>
+
+        <div class="col-md-4 mb-4 P-1">
+      <div class="card CONSULT-CARD">
+        <div class="card-body">
+          <i class="fas fa-home"></i>
+          <h5 class="card-title">Traditional Houses</h5>
+          <p class="card-text">
+            Constructing and restoring houses with traditional techniques, ensuring cultural aesthetics and long-lasting durability.
+          </p>
+        </div>
+      </div>
+    </div>
   </div>
 
+<!-- END OF THE SAME ROW -->
+
+<!-- <second row > -->
+  <div class="row">
+    <div class="col-md-12 mb-4">
+      <div class="card CONSULT-CARD">
+        <div class="card-body">
+          <i class="fas fa-leaf"></i>
+          <h5 class="card-title">Natural & Sustainable Construction</h5>
+          <p class="card-text">
+            Combining eco-friendly methods and sustainable practices to create strong, long-lasting, and environmentally responsible structures:
+          </p>
+          <!-- <Scrollable list > -->
+          <div class="scrollable-list">
+            <ul>
+              <li>Bamboo Huts</li>
+              <li>Mud Hut</li>
+              <li>Steel House</li>
+              <li>Eco-Friendly Modern Statue</li>
+              <li>Bamboo Huts</li>
+              <li>Mud Hut</li>
+              <li>Steel House</li>
+              <li>Eco-Friendly Modern Statue</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+  
+<!--  Consultancy Section END-->
+  
   <!-- Shop scroll -->
   <section class="shop-by-Category">
     <h2>Shop Here?</h2>
